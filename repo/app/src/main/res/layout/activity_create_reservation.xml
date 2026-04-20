@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="New reservation" android:textSize="20sp" android:textStyle="bold"/>
+    <Spinner android:id="@+id/typeSpinner" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Spinner android:id="@+id/resourceSpinner" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/classId" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Class id (optional)"/>
+    <EditText android:id="@+id/durationMin" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Duration minutes" android:inputType="number" android:text="60"/>
+    <Button android:id="@+id/submitBtn" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Submit"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="8dp"/>
+</LinearLayout>

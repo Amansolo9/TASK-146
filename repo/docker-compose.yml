@@ -1,0 +1,10 @@
+version: "3.8"
+
+services:
+  build:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: campus-builder
+    volumes:
+      - ./outputs:/output

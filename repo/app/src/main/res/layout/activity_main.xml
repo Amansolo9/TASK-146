@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView android:id="@+id/greeting" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:textSize="18sp"/>
+    <Button android:id="@+id/goReservations" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Reservations"/>
+    <Button android:id="@+id/goParking" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Parking"/>
+    <Button android:id="@+id/goAssets" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Master data"/>
+    <Button android:id="@+id/goOps" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Operations board"/>
+    <Button android:id="@+id/goReports" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Reports"/>
+</LinearLayout>
